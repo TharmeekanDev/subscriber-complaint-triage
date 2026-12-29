@@ -1,7 +1,7 @@
 # Subscriber complaint triage for a magazine
 
-A complaint is masked, classified by a custom model on Amazon SageMaker AI, summarised by a model on
-Amazon Bedrock, validated, and placed in a team queue or a human review queue.
+A complaint is masked, classified by a custom model on Amazon SageMaker AI, summarised by a Groq-hosted model
+(or a model on Amazon Bedrock, where the account has quota), validated, and placed in a team queue or a human review queue.
 
 ## Architecture
 
@@ -17,7 +17,7 @@ flowchart LR
   end
   S[Complaint] --> M[Local masking] --> A[Bedrock ApplyGuardrail]
   A -->|masked text, IAM call| E
-  E --> F[Bedrock Converse + guardrail]
+  E --> F[Groq summary, output checked by the guardrail]
   F --> V{Validate}
   V -->|ok| Q[Team queue]
   V -->|doubt or failure| H[Human review]
@@ -55,9 +55,11 @@ uv pip install -r app/requirements.txt
 aws cloudformation deploy --template-file app/guardrail.yaml --stack-name complaint-triage-guardrail
 aws cloudformation describe-stacks --stack-name complaint-triage-guardrail --query "Stacks[0].Outputs"
 export BEDROCK_GUARDRAIL_ID=<GuardrailId> BEDROCK_GUARDRAIL_VERSION=<GuardrailVersion>
+export FM_PROVIDER=groq
+read -rs -p "Groq API key: " GROQ_API_KEY && export GROQ_API_KEY
 python app/triage.py events/subscriber-complaint.json
 python app/triage.py events/prompt-attack.json
-BEDROCK_MODEL_ID=does-not-exist python app/triage.py events/subscriber-complaint.json   # failure demo
+GROQ_MODEL=does-not-exist python app/triage.py events/subscriber-complaint.json   # failure demo
 ```
 
 ## Cleanup

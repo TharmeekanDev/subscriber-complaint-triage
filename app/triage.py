@@ -89,13 +89,13 @@ def triage(message, classify, bedrock, guardrail, model_id):
             inferenceConfig={"maxTokens": 300, "temperature": 0},
             guardrailConfig=guardrail,
         )
-        record.update(validate_summary(response))
+        record.update(validate_summary(response), summaryModel=model_id)
         if insight["score"] < MINIMUM_SCORE:
             raise Review("low_confidence")
     except Review as reason:
         return {**record, "maskedMessage": record.get("maskedMessage", safe), "reason": str(reason)}
     except Exception as error:  # fail closed on any dependency problem
-        print(f"{stage} failed: {type(error).__name__}", file=sys.stderr)
+        print(f"{stage} failed: {type(error).__name__} {getattr(error, 'code', '')}", file=sys.stderr)
         return {**record, "maskedMessage": record.get("maskedMessage", safe), "reason": f"{stage}_unavailable"}
     return {**record, "status": "routed", "queue": record["category"]}
 
@@ -124,9 +124,15 @@ def main():
         "guardrailIdentifier": os.environ["BEDROCK_GUARDRAIL_ID"],
         "guardrailVersion": os.environ["BEDROCK_GUARDRAIL_VERSION"],
     }
+    model_id = os.environ.get("BEDROCK_MODEL_ID", "apac.amazon.nova-lite-v1:0")
+    if os.environ.get("FM_PROVIDER") == "groq":
+        from fm import GroqWithGuardrail
+
+        bedrock = GroqWithGuardrail(bedrock, os.environ["GROQ_API_KEY"])
+        model_id = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
     record = triage(
         json.loads(args.complaint.read_text()).get("message"), classify, bedrock, guardrail,
-        os.environ.get("BEDROCK_MODEL_ID", "apac.amazon.nova-lite-v1:0"),
+        model_id,
     )
     args.queue_file.parent.mkdir(parents=True, exist_ok=True)
     with args.queue_file.open("a", encoding="utf-8") as queue:

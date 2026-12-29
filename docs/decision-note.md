@@ -7,6 +7,11 @@ application is a command-line client with IAM-signed calls, which avoids extra h
 **Training compute.** The new account had a zero quota for Training jobs, so training runs as a SageMaker
 Processing step in the same pipeline, using the same container and gate.
 
+**Foundation model.** The new AWS account had a Bedrock quota of 0 for text models, so the summary comes
+from a model hosted by Groq, called through its API on the free tier (Google's free tier was refused). The Bedrock guardrail still screens input and output. Only
+masked, synthetic text leaves AWS; free-tier terms may differ on data use, so real data would need a
+paid or in-cloud service. The API key is read from an environment variable and never committed.
+
 **Model.** Word and character TF-IDF with logistic regression, chosen by 5-fold cross-validation on the
 training split only.
 

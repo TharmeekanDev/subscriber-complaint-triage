@@ -16,15 +16,16 @@ Resources:
           - {Type: PROMPT_ATTACK, InputStrength: HIGH, OutputStrength: NONE}
       SensitiveInformationPolicyConfig:
         PiiEntitiesConfig:
-          - {Type: NAME, Action: ANONYMIZE}
-          - {Type: ADDRESS, Action: ANONYMIZE}
-          - {Type: EMAIL, Action: ANONYMIZE}
-          - {Type: PHONE, Action: ANONYMIZE}
-          - {Type: CREDIT_DEBIT_CARD_NUMBER, Action: ANONYMIZE}
+          - {Type: NAME, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: ADDRESS, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: EMAIL, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: PHONE, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: CREDIT_DEBIT_CARD_NUMBER, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
   Version:
     Type: AWS::Bedrock::GuardrailVersion
     Properties:
       GuardrailIdentifier: !GetAtt Guardrail.GuardrailId
+      Description: revision 2
 Outputs:
   GuardrailId:
     Value: !GetAtt Guardrail.GuardrailId
