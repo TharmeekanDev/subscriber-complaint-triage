@@ -1,0 +1,34 @@
+name: Workshop CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  container-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check shell scripts
+        shell: bash
+        run: |
+          for script in scripts/*.sh; do
+            bash -n "$script"
+          done
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Test release gate and triage safety
+        run: |
+          pip install -r requirements.txt
+          python -m unittest discover -s tests -v
+      - name: Test training, evaluation, and serving containers
+        run: bash scripts/smoke-containers.sh

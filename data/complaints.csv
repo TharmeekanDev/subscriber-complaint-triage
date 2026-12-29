@@ -1,0 +1,185 @@
+text,label
+I was charged twice for my monthly plan,billing
+The invoice shows the wrong tax amount,billing
+My refund has not arrived yet,billing
+Please explain this unexpected subscription fee,billing
+My credit card was billed after cancellation,billing
+I need a copy of my payment receipt,billing
+The discount code did not reduce my bill,billing
+I was overcharged for the premium package,billing
+The renewal payment failed but funds were deducted,billing
+Can you correct the amount on my invoice,billing
+I need to change the billing address,billing
+Why was my card charged again today,billing
+The payment went through but the invoice is missing,billing
+Please refund the duplicate transaction,billing
+My subscription price increased without notice,billing
+The bank statement lists two separate charges,billing
+The mobile app crashes when I open the dashboard,technical
+Login fails with an authentication error,technical
+The API returns a 500 status code,technical
+The page freezes when uploading a file,technical
+I cannot reset my password using the email link,technical
+The integration stopped syncing data,technical
+Our dashboard is displaying a blank screen,technical
+The website loads very slowly after the update,technical
+The webhook is sending invalid payloads,technical
+The application keeps logging me out,technical
+Exporting reports causes the browser to hang,technical
+The search feature is not returning any results,technical
+The notification settings are not saving,technical
+I get a timeout error while opening reports,technical
+The service is unavailable on my phone,technical
+The latest release broke the login form,technical
+My package arrived three days late,delivery
+The parcel was delivered to the wrong house,delivery
+Tracking information has not updated for a week,delivery
+My order is still missing after dispatch,delivery
+The courier left my package outside in the rain,delivery
+When will my replacement item be shipped,delivery
+The delivery driver never contacted me,delivery
+My order has not reached the pickup point,delivery
+The shipment was marked delivered but I have nothing,delivery
+I received a damaged box from the courier,delivery
+Please update the shipping address before dispatch,delivery
+The estimated delivery date has passed,delivery
+The tracking number is not recognized,delivery
+My express delivery is delayed,delivery
+The parcel was returned before I could collect it,delivery
+Part of my order did not arrive in the shipment,delivery
+The support agent was rude during our call,service
+Nobody responded to my complaint for two days,service
+Customer service closed my ticket without helping,service
+I had a great interaction with the help desk,service
+The representative gave me incorrect information,service
+I was transferred between multiple support teams,service
+The support team never followed up on my request,service
+I would like to speak with a manager,service
+The agent was polite but could not resolve my concern,service
+It took too long to reach a human representative,service
+My support ticket was ignored,service
+The helpline staff were unprofessional,service
+I want to leave feedback about your customer service,service
+The support response was unhelpful,service
+Nobody answered the phone at the contact center,service
+The representative ended the chat unexpectedly,service
+My magazine subscription was renewed twice this month,billing
+I was billed for a year but I chose the monthly plan,billing
+You took payment after I cancelled my magazine,billing
+The gift subscription was charged to my card two times,billing
+Why is my renewal price higher than the offer I signed up for,billing
+I still have not received the refund for the cancelled subscription,billing
+The student discount was not applied to my renewal,billing
+I paid for print and digital but the invoice shows the wrong amount,billing
+Auto renewal charged me even though I switched it off,billing
+Please send me a receipt for my annual subscription payment,billing
+My free trial turned into a paid plan without any warning,billing
+I was charged in dollars instead of rupees,billing
+The promotional price is missing from my bill,billing
+Money left my account but my subscription still shows unpaid,billing
+This month's magazine never arrived at my house,delivery
+My print copy came with torn pages and a wet cover,delivery
+The latest issue was delivered to my old address,delivery
+I received the same issue twice and missed the new one,delivery
+The magazine arrives two weeks after it reaches the shops,delivery
+The postman folded the magazine and ruined it,delivery
+My copy is missing the free supplement,delivery
+I moved house and the issues still go to the previous place,delivery
+No print issue has come since I subscribed,delivery
+The wrapping was open and the gift with the issue was gone,delivery
+The December edition is still not here,delivery
+The courier left the magazine at the wrong gate,delivery
+I got the international edition instead of the local one,delivery
+My back issue order has not been shipped,delivery
+I cannot open the digital edition in the app,technical
+The e-magazine pages are blank on my tablet,technical
+My login stopped working after the website update,technical
+The app closes whenever I download the new issue,technical
+The paywall blocks me even though I am a subscriber,technical
+The password reset email never reaches me,technical
+The text in the digital issue is too blurry to read and zoom fails,technical
+The archive search returns an error page,technical
+My downloaded issues disappeared from the app,technical
+The newsletter link leads to a broken page,technical
+The payment page keeps spinning and will not load,technical
+Videos in the online articles do not play,technical
+I am logged out every time I turn a page,technical
+The digital reader shows last month's issue only,technical
+Your subscription desk staff spoke to me very rudely,service
+I emailed three times and nobody replied,service
+The agent promised to call back and never did,service
+I waited forty minutes on the phone and was cut off,service
+The person on the chat did not understand my question,service
+Nobody will help me and I am passed from one desk to another,service
+My complaint was closed without any explanation,service
+I want to thank the lady at your office for her kind help,service
+The staff gave me two different answers about my plan,service
+I asked for a manager and was refused,service
+Your reply was a copy and paste that ignored my problem,service
+The office never answers during the advertised hours,service
+I am unhappy with how my cancellation request was handled by your team,service
+The representative was dismissive when I explained the issue,service
+My bank shows a deduction for the magazine that I did not approve,billing
+I was charged the full price despite having a coupon code,billing
+The amount taken from my card is more than the subscription price,billing
+Please stop the monthly payment and return the last charge,billing
+I paid my renewal but received another payment reminder,billing
+The tax on my subscription receipt looks incorrect,billing
+My refund for the duplicate payment is still pending,billing
+I need a corrected invoice with my company name,billing
+You billed me for a second subscription I never ordered,billing
+The charge on my statement does not match the plan I chose,billing
+I was asked to pay again although I already paid online,billing
+Why did you deduct money after my subscription expired,billing
+The cancellation fee was never mentioned when I subscribed,billing
+Please explain the extra amount on this month's bill,billing
+My payment was taken twice at checkout,billing
+I want my money back for the months after I cancelled,billing
+I am still waiting for the printed magazine this month,delivery
+The parcel with my magazine is lost in the post,delivery
+My issue was left at my neighbour's house,delivery
+The delivery person leaves the magazine outside the building,delivery
+The magazine arrived bent and soaked from the rain,delivery
+Two issues in a row have not been delivered,delivery
+Please change the delivery address for my print copy,delivery
+The free tote bag that should ship with my subscription has not arrived,delivery
+My gift copy was never delivered to my friend,delivery
+The issue came very late again this month,delivery
+I only received the cover and the inside pages were missing,delivery
+The special edition I ordered has not been dispatched,delivery
+Tracking shows delivered but there is no magazine in my mailbox,delivery
+The wrong magazine was delivered to me,delivery
+My posted copy is several days overdue,delivery
+The package was damaged when it arrived,delivery
+The app crashes when I try to read the magazine offline,technical
+I get an error message when signing in to read articles,technical
+The website does not recognise my subscriber account online,technical
+The digital magazine will not load on my phone,technical
+I cannot download the PDF of the latest issue,technical
+The page numbers jump and the reader freezes,technical
+My bookmarks are not saving in the app,technical
+The verification code for login never arrives by email,technical
+The site shows a blank screen after I log in,technical
+Images in the e-edition do not load,technical
+The app says my subscription is inactive on my new phone although it works on the website,technical
+The search box on the website returns nothing,technical
+The audio version of the article stops after a few seconds,technical
+I cannot update my password on the account page,technical
+The link to activate digital access is broken,technical
+The reader app keeps asking me to log in again,technical
+No one from your team has responded to my email,service
+The person at the counter was impolite to me,service
+I have been waiting a week for someone to call me back,service
+Your customer care hung up on me,service
+The staff did not listen to what I was saying,service
+I was told the issue was solved but nobody actually did anything,service
+It is impossible to reach a real person at your office,service
+The agent kept repeating a script and did not help,service
+I would like to complain about the behaviour of your staff,service
+Your team was very helpful and patient with me yesterday,service
+I received conflicting information from two employees,service
+My request to speak to a supervisor was ignored,service
+The response to my complaint took far too long,service
+The support chat closed while I was still explaining,service
+The employee made me repeat my problem several times,service
+I am disappointed with the attitude of the subscription team,service
